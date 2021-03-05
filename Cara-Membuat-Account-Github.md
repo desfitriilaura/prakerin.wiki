@@ -28,6 +28,7 @@ https://github.com/desfitriilaura/prakerin/blob/main/7.png
 https://github.com/desfitriilaura/prakerin/blob/main/8.png
 
 10. Setelah berhasil masuk kalian akan ditanyakan mengenai apa yang akan anda lakukan terlebih dahulu, ini bisa diisi sesuai dengan apa yang akan pertama kali anda lakukan di Github. Sebagai contoh disini saya akan memilih Create a repository.
+https://github.com/desfitriilaura/prakerin/blob/main/9.png
 
 11. Setelah itu kalian bisa membuat repository sesuai yang kalian inginkan seperti beberapa gambar berikut:
 - Mengisi Repository name
