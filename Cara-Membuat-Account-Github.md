@@ -47,6 +47,7 @@ https://github.com/desfitriilaura/prakerin/blob/main/12.png
 https://github.com/desfitriilaura/prakerin/blob/main/13.png
 
 15. Pada kolom ini, kalian bisa mengisi dengan apapun yang mau kalian publish. 
+https://github.com/desfitriilaura/prakerin/blob/main/14.png
 
 16. Jika kalian ingin mengupload foto kedalam wiki, kalian bisa kembali ke code lalu pilih add file dan pilih upload files.
 
