@@ -44,6 +44,7 @@ https://github.com/desfitriilaura/prakerin/blob/main/11.png
 https://github.com/desfitriilaura/prakerin/blob/main/12.png
 
 14. Setelah itu kalian bisa tuliskan judul sesuai dengan keinginan kalian.
+https://github.com/desfitriilaura/prakerin/blob/main/13.png
 
 15. Pada kolom ini, kalian bisa mengisi dengan apapun yang mau kalian publish. 
 
