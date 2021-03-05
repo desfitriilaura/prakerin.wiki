@@ -56,6 +56,7 @@ https://github.com/desfitriilaura/prakerin/blob/main/15.png
 https://github.com/desfitriilaura/prakerin/blob/main/16.png
 
 18. Lalu langkah terakhir kalian bisa pilih "Commit Changes".
+https://github.com/desfitriilaura/prakerin/blob/main/17.png
 
 19. Jika kalian ingin menyebarkan gambar tersebut atau ingin memasukkan nya ke dalam wiki, kalian bisa klik Code lalu copy link gambar seperti dibawah ini. 
 
