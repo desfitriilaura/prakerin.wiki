@@ -38,6 +38,7 @@ https://github.com/desfitriilaura/prakerin/blob/main/9.png
 https://github.com/desfitriilaura/prakerin/blob/main/10.png
 
 12. Lalu tampilan Github kalian akan menjadi seperti ini : 
+https://github.com/desfitriilaura/prakerin/blob/main/11.png
 
 13. Sedikit praktek dasar pada Github, disini saya akan mencoba membuat wiki dengan cara memilih icon Wiki lalu klik "Create the first page".
 
