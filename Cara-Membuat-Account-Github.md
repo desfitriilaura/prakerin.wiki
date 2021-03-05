@@ -9,11 +9,10 @@ https://github.com/desfitriilaura/prakerin/blob/main/1.png
 2. Setelah itu untuk memverifikasi akun kalian, kalian bisa pilih "Verify".
 https://github.com/desfitriilaura/prakerin/blob/main/2%20yang%20bener.png
 
-3. Untuk memverifikasi akun, kalian akan disuruh memilih icon Galaxy Sprial seperti dibawah ini.
+3. Untuk memverifikasi akun, kalian akan disuruh memilih icon Galaxy Sprial. Jika pilihan kalian sudah benar, maka akan muncul centang seperti ini dan kalian bisa melanjutkan dengan memilih "Create Account".
+https://github.com/desfitriilaura/prakerin/blob/main/2.png
 
-4. Jika pilihan kalian sudah benar, maka akan muncul centang seperti ini dan kalian bisa melanjutkan dengan memilih "Create Account".
-
-5. Kemudian kalian akan disuruh mengisi tentang pekerjaan kalian saat ini, jika pelajar maka pilih bagian pelajar disini.
+4. Kemudian kalian akan disuruh mengisi tentang pekerjaan kalian saat ini, jika pelajar maka pilih bagian pelajar disini.
 
 6. Seetelah itu, Github juga akan menanyakan berapa banyak pengalaman pemrograman yang kalian miliki. jika belum, kalian bisa memilih none seperti gambar dibawah ini.
 
