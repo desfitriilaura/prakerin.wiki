@@ -25,6 +25,7 @@ https://github.com/desfitriilaura/prakerin/blob/main/6.png
 https://github.com/desfitriilaura/prakerin/blob/main/7.png
 
 9. Jika sudah kalian bisa cek email kalian yang kalian masukan saat pertama kali membuat akun Github. kalian akan mendapatkan pesan verifikasi email dan bisa mengikuti langkah selanjutnya sesuai dengan yang tertera pada pesan email. Pilih Verify Email Adreess. Setelah itu kalian juga akan diarahkan untuk Sign In dengan akun yang sudah kalian buat sebelumnya. 
+https://github.com/desfitriilaura/prakerin/blob/main/8.png
 
 10. Setelah berhasil masuk kalian akan ditanyakan mengenai apa yang akan anda lakukan terlebih dahulu, ini bisa diisi sesuai dengan apa yang akan pertama kali anda lakukan di Github. Sebagai contoh disini saya akan memilih Create a repository.
 
