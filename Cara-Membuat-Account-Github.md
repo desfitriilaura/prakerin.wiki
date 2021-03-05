@@ -19,6 +19,7 @@ https://github.com/desfitriilaura/prakerin/blob/main/4.png
 https://github.com/desfitriilaura/prakerin/blob/main/5.png
 
 7. Kalian akan diberi pertanyaan apa tujuan kalian menggunakan Github, disini kalian bebas untuk memilih tujuan sendiri. karena tujuan saya memakai Github untuk mempelajari Github dan mengumpulkan pekerjaan sekolah maka saya memilih opsi dibawah ini.
+https://github.com/desfitriilaura/prakerin/blob/main/6.png
 
 8. Pada bagian ini, kalian bisa isi dengan apapun yang membuat kalian tertarik setelah itu pilih Complete Setup.
 
