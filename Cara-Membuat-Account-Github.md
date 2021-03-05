@@ -16,6 +16,7 @@ https://github.com/desfitriilaura/prakerin/blob/main/2.png
 https://github.com/desfitriilaura/prakerin/blob/main/4.png
 
 6. Seetelah itu, Github juga akan menanyakan berapa banyak pengalaman pemrograman yang kalian miliki. jika belum, kalian bisa memilih none seperti gambar dibawah ini.
+https://github.com/desfitriilaura/prakerin/blob/main/5.png
 
 7. Kalian akan diberi pertanyaan apa tujuan kalian menggunakan Github, disini kalian bebas untuk memilih tujuan sendiri. karena tujuan saya memakai Github untuk mempelajari Github dan mengumpulkan pekerjaan sekolah maka saya memilih opsi dibawah ini.
 
