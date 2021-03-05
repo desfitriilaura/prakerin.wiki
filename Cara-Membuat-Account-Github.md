@@ -13,6 +13,7 @@ https://github.com/desfitriilaura/prakerin/blob/main/2%20yang%20bener.png
 https://github.com/desfitriilaura/prakerin/blob/main/2.png
 
 4. Kemudian kalian akan disuruh mengisi tentang pekerjaan kalian saat ini, jika pelajar maka pilih bagian pelajar disini.
+https://github.com/desfitriilaura/prakerin/blob/main/4.png
 
 6. Seetelah itu, Github juga akan menanyakan berapa banyak pengalaman pemrograman yang kalian miliki. jika belum, kalian bisa memilih none seperti gambar dibawah ini.
 
