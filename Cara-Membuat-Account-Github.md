@@ -35,6 +35,7 @@ https://github.com/desfitriilaura/prakerin/blob/main/9.png
 - Memilih apakah kalian akan membuat akun ini untuk public atau private
 - Lalu kalian bisa centang pada bagian "add a readme file"
 - Dan terakhir kalian bisa klik "Create repository"
+https://github.com/desfitriilaura/prakerin/blob/main/10.png
 
 12. Lalu tampilan Github kalian akan menjadi seperti ini : 
 
