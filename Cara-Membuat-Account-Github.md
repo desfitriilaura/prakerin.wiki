@@ -50,6 +50,7 @@ https://github.com/desfitriilaura/prakerin/blob/main/13.png
 https://github.com/desfitriilaura/prakerin/blob/main/14.png
 
 16. Jika kalian ingin mengupload foto kedalam wiki, kalian bisa kembali ke code lalu pilih add file dan pilih upload files.
+https://github.com/desfitriilaura/prakerin/blob/main/15.png
 
 17. Kemudian pilih "Choose your files".
 
