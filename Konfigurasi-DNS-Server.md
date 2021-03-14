@@ -10,14 +10,17 @@ Langkah-Langkah Konfigurasi DNS Server:
 
 4. Lalu masukkan perintah nano /etc/hostname dan edit file dengan mengisi hostname yang ingin dipakai untuk DNS. Jangan lupa untuk save dengan cara tekan ctrl+x, y dan enter.
 ![](https://github.com/desfitriilaura/prakerin/blob/a47d6173c9f77ce02161af02fa10ca363ca907e4/Screenshot_2.png)
+
 ![](https://github.com/desfitriilaura/prakerin/blob/a47d6173c9f77ce02161af02fa10ca363ca907e4/Screenshot_3.png)
 
 5. Kemudian kita masuk ke file hosts menggunakan perintah nano /etc/hosts dan edit menjadi IP Address dns dan juga hostname dns.
 ![](https://github.com/desfitriilaura/prakerin/blob/a47d6173c9f77ce02161af02fa10ca363ca907e4/Screenshot_4.png)
+
 ![](https://github.com/desfitriilaura/prakerin/blob/a47d6173c9f77ce02161af02fa10ca363ca907e4/Screenshot_5.png)
 
 6. Setelah itu ketikkan perintah nano/etc/network/interfaces dan isi interface enp0s8 dengan ip address yang sesuai.
 ![](https://github.com/desfitriilaura/prakerin/blob/a47d6173c9f77ce02161af02fa10ca363ca907e4/Screenshot_6.png)
+
 ![](https://github.com/desfitriilaura/prakerin/blob/a47d6173c9f77ce02161af02fa10ca363ca907e4/Screenshot_7.png)
 
 7. Lalu pindah ke direktori bind dengan menggunakan perintah cd /etc/bind dan masukkan perintah ls guna untuk melihat file yang ada.
@@ -28,18 +31,22 @@ Langkah-Langkah Konfigurasi DNS Server:
 
 9. Setelah itu kita masukkan perintah nano named.conf.default-zones dan ubah 3 oktet IP nya menjadi 3 oktet pertama dari IP dns kita dan ubah menjadi hostname dns menjadi file yang telah di copy.
 ![](https://github.com/desfitriilaura/prakerin/blob/a47d6173c9f77ce02161af02fa10ca363ca907e4/Screenshot_11.png)
+
 ![](https://github.com/desfitriilaura/prakerin/blob/a47d6173c9f77ce02161af02fa10ca363ca907e4/Screenshot_12.png)
 
 10. Lalu masukkan perintah nano db.23 dan ubah localhost menjadi hostname domain. Disini saya mengubah oktet terakhir dari ip address saya menjadi 1.
 ![](https://github.com/desfitriilaura/prakerin/blob/11959a01796394c8f8e9bf10bbebdb418b8a4190/db23.png)
+
 ![](https://github.com/desfitriilaura/prakerin/blob/11959a01796394c8f8e9bf10bbebdb418b8a4190/lauracom.png)
 
 11. Kemudian masukkan perintah nano db.domain, ubah localhost menjadi nama domain dan ip menjadi ip address dns. 
 ![](https://github.com/desfitriilaura/prakerin/blob/a36c8c0409293f4a5348aaff446c189088376db0/nanodbdomain.png)
+
 ![](https://github.com/desfitriilaura/prakerin/blob/a36c8c0409293f4a5348aaff446c189088376db0/laura%20root.png)
 
 12. Masukkan juga perintah nano /etc/resolv.conf, ubah  nameserver menjadi ip address dan search menjadi domain.
 ![](https://github.com/desfitriilaura/prakerin/blob/0a1f1f2ee845cc912e6949179435b1578b72bdd9/resolv.png)
+
 ![](https://github.com/desfitriilaura/prakerin/blob/0a1f1f2ee845cc912e6949179435b1578b72bdd9/nameserver.png)
 
 13. Setelah itu kita restart network dengan perintah /etc/init.d/networking restart hingga statusnya berubah menjadi OK. Jika status anda filed atau gagal, silahkan cek pada konfigurasi sebelumnya dan masukkan perintah journalctl -x untuk melihat letak error nya ada dimana.
