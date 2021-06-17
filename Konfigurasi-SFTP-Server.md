@@ -5,16 +5,16 @@ Langkah-Langkah Konfigurasi SFTP Server:
 1. Langkah pertama, kita masuk ke debian yang sudah terinstall terlebih dahulu lalu masuk sebagai user root dan masukkan perintah su.
 
 
-![](https://github.com/desfitriilaura/prakerin/blob/6eca6aefc68159b72185252f284b77f479430490/1.png)
+   ![](https://github.com/desfitriilaura/prakerin/blob/6eca6aefc68159b72185252f284b77f479430490/1.png)
 
 2. Selanjutnya buatlah group baru dengan menggunakan perintah groupadd namagroup.
 
 
-![](https://github.com/desfitriilaura/prakerin/blob/6eca6aefc68159b72185252f284b77f479430490/Screenshot_1.png)
+   ![](https://github.com/desfitriilaura/prakerin/blob/6eca6aefc68159b72185252f284b77f479430490/Screenshot_1.png)
 
 3. Setelah itu buat dan masukkan user baru menggunakan perintah adduser namauser. Dan buat user kedua dengan menggunakan perintah yang sama.
 
-![](https://github.com/desfitriilaura/prakerin/blob/6eca6aefc68159b72185252f284b77f479430490/Screenshot_2.png)
+   ![](https://github.com/desfitriilaura/prakerin/blob/6eca6aefc68159b72185252f284b77f479430490/Screenshot_2.png)
 
 
 ![](https://github.com/desfitriilaura/prakerin/blob/6eca6aefc68159b72185252f284b77f479430490/Screenshot_3.png)
